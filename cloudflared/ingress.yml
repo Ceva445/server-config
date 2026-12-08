@@ -27,6 +27,9 @@ ingress:
     service: http://localhost:8011
   - hostname: garaz.piatek-magazyn.com
     service: http://localhost:8012
+  # TEST copy of MONOLIT for manual tests (~/Desktop/apps/monolit-test)
+  - hostname: monolit-test.piatek-magazyn.com
+    service: http://localhost:8013
   # apex domain -> landing page (project list)
   - hostname: piatek-magazyn.com
     service: http://localhost:8009
