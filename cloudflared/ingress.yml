@@ -33,6 +33,9 @@ ingress:
   # TEST copy of SALDO PALET for manual tests (~/Desktop/apps/saldo-test)
   - hostname: saldo-test.piatek-magazyn.com
     service: http://localhost:8014
+  # TEST copy of PINOKIO for manual tests (~/Desktop/apps/pinokio-test)
+  - hostname: pinokio-test.piatek-magazyn.com
+    service: http://localhost:8015
   # apex domain -> landing page (project list)
   - hostname: piatek-magazyn.com
     service: http://localhost:8009

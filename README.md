@@ -23,7 +23,8 @@ Configuration for the home server (NucBox, Ubuntu) hosting projects under the
 - Ports: pinokio → 8000, szafa → 8001, ai → 8002, saldo → 8003, zwroty → 8004, delivery → 8005,
   recive → 8006, cups → 8007, langup → 8008, landing (apex) → 8009, ecom-zwroty → 8010,
   monolit → 8011, garaz → 8012, monolit-test (test copy of monolit) → 8013,
-  saldo-test (test copy of saldo) → 8014; next project → 8015.
+  saldo-test (test copy of saldo) → 8014,
+  pinokio-test (test copy of pinokio) → 8015; next project → 8016.
 - Cloudflare Tunnel (`cloudflared`, systemd) maps subdomains to local ports —
   no open ports on the router.
 
