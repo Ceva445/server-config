@@ -30,6 +30,9 @@ ingress:
   # TEST copy of MONOLIT for manual tests (~/Desktop/apps/monolit-test)
   - hostname: monolit-test.piatek-magazyn.com
     service: http://localhost:8013
+  # TEST copy of SALDO PALET for manual tests (~/Desktop/apps/saldo-test)
+  - hostname: saldo-test.piatek-magazyn.com
+    service: http://localhost:8014
   # apex domain -> landing page (project list)
   - hostname: piatek-magazyn.com
     service: http://localhost:8009
